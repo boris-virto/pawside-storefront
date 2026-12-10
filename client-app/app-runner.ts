@@ -65,9 +65,6 @@ import type { PageContextResponseType } from "./core/api/graphql/types";
  */
 const ASK_PLATFORM_FOR_PLUGINS = isFederationEnabled() && !import.meta.env.APP_MODULES_FEDERATION_REMOTES;
 
-/** VCST-6030 demo branch: the conference theme, pinned regardless of the store setting. */
-const DEMO_THEME_PRESET = "paprika";
-
 /** The preview plugins are optional: a failed load leaves the app booting without them. */
 function reportOptionalChunkFailure(error: unknown): undefined {
   ignoreChunkLoadFailure(error);
@@ -131,7 +128,7 @@ export default async () => {
   const { currentCurrency } = useCurrency();
   const { init: initializeHotjar } = useHotjar();
   const { fetchCatalogMenu } = useNavigations();
-  const { setWhiteLabelingSettings } = useWhiteLabeling();
+  const { themePresetName, setWhiteLabelingSettings } = useWhiteLabeling();
   const { setModules, outdatedModules } = useModules();
   const notifications = useNotifications();
 
@@ -271,12 +268,8 @@ export default async () => {
    */
 
   setWhiteLabelingSettings(whiteLabelingSetting);
-  // VCST-6030 demo branch: the conference theme is pinned here so it does not depend on
-  // the store's preset setting. A palette published in Site Builder still repaints its colours.
-  // Drop this constant and restore `themePresetName` with `setupThemePalette(() => !!themePresetName.value)`
-  // to bring back backend-driven presets.
-  await addPresetToThemeContext(DEMO_THEME_PRESET);
-  setupThemePalette(() => false);
+  await addPresetToThemeContext(themePresetName.value || themeContext.value.defaultPresetName);
+  setupThemePalette(() => Boolean(themePresetName.value));
   // Awaited before mount with the design styles, so a preset's stylesheet never paints late.
   const presetStylesReady = loadPresetStyles(themeContext.value.activePresetName ?? "");
 

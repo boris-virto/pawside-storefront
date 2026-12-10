@@ -19,8 +19,7 @@ const emit = defineEmits<IEmits>();
 defineProps<IProps>();
 
 const pages = {
-  "/": defineAsyncComponent(() => import("@/pages/demo-home/demo-home.vue")),
-  "/demo-landing": defineAsyncComponent(() => import("@/pages/demo-landing.vue")),
+  "/": defineAsyncComponent(() => import("@/pages/catalog.vue")),
 } as const;
 
 const route = useRoute();

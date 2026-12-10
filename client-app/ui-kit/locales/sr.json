@@ -1,0 +1,54 @@
+{
+  "ui_kit": {
+    "buttons": {
+      "add_to_cart": "Dodaj u korpu",
+      "apply": "Primeni",
+      "cancel": "Otkaži",
+      "clear": "Obriši",
+      "close": "Zatvori",
+      "filters": "Filteri",
+      "ok": "U redu",
+      "remove_all": "Ukloni sve",
+      "remove_from_cart": "Ukloni iz korpe",
+      "remove_selected": "Ukloni izabrano",
+      "see_more": "Prikaži više",
+      "see_less": "Prikaži manje",
+      "update_cart": "Ažuriraj korpu"
+    },
+    "accessibility": {
+      "product_quantity": "Količina proizvoda",
+      "decrease_quantity": "Smanji količinu",
+      "increase_quantity": "Povećaj količinu",
+      "nav_previous": "Prethodno",
+      "nav_next": "Dalje"
+    },
+    "calendar": {
+      "clear": "Obriši"
+    },
+    "labels": {
+      "price_per_item": "Cena po artiklu",
+      "product": "Proizvod",
+      "product_quantity": "Količina proizvoda",
+      "subtotal": "Međuzbir",
+      "total": "Ukupno"
+    },
+    "messages": {
+      "no_results": "Nema rezultata"
+    },
+    "add_to_cart": {
+      "errors": {
+        "out_of_stock": "Nema na stanju"
+      }
+    },
+    "pagination": {
+      "previous": "Prethodno",
+      "next": "Dalje"
+    },
+    "select": {
+      "no_results_found": "Nema rezultata"
+    },
+    "reach_limit": {
+      "end_list": "Stigli ste do kraja liste."
+    }
+  }
+}

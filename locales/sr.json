@@ -1,0 +1,757 @@
+{
+  "common": {
+    "buttons": {
+      "home": "Početna strana",
+      "ok": "U redu",
+      "cancel": "Otkaži",
+      "close": "Zatvori",
+      "confirm": "Potvrdi",
+      "submit": "Pošalji",
+      "create": "Napravi",
+      "update": "Ažuriraj",
+      "remove": "Ukloni",
+      "save": "Sačuvaj",
+      "edit": "Izmeni",
+      "settings": "Podešavanja",
+      "change": "Promeni",
+      "delete": "Obriši",
+      "continue_shopping": "Nastavi kupovinu",
+      "select": "Izaberi",
+      "choose": "Izaberi",
+      "allFilters": "Svi filteri",
+      "filters": "Filteri",
+      "back": "Nazad",
+      "reset": "Poništi",
+      "register": "Registrujte se",
+      "reset_password": "Ponovo postavite lozinku",
+      "reset_filters": "Poništi filtere",
+      "add_to_cart": "Dodaj u korpu",
+      "apply": "Primeni",
+      "send": "Pošalji",
+      "more": "Više",
+      "yes": "Da",
+      "no": "Ne",
+      "clear_cart": "Isprazni korpu",
+      "place_order": "Pošalji porudžbinu",
+      "back_to_cart": "Nazad u korpu",
+      "go_to_checkout": "Nastavi na završetak kupovine",
+      "show_more": "Prikaži više",
+      "pay_now": "Plati odmah",
+      "payment_details": "Podaci za plaćanje",
+      "view_cart": "Otvori korpu",
+      "remove_selected": "Ukloni izabrano",
+      "previous": "Prethodno",
+      "next": "Dalje",
+      "all_filters": "Svi filteri",
+      "sort_by": "Sortiraj po",
+      "add_items_to_cart": "Dodaj artikle u korpu",
+      "add_with_bulk_order": "Dodaj putem brze porudžbine",
+      "my_orders": "Moje porudžbine",
+      "show_less": "Prikaži manje",
+      "all_products": "Svi proizvodi",
+      "buy_now": "Kupi odmah",
+      "see_all": "Prikaži sve"
+    },
+    "labels": {
+      "password": "Lozinka",
+      "first_name": "Ime",
+      "last_name": "Prezime",
+      "address": "Adresa",
+      "phone": "Telefon",
+      "email": "E-pošta",
+      "country": "Država",
+      "city": "Grad",
+      "address_line1": "Adresa",
+      "quantity": "Količina",
+      "total": "Ukupno",
+      "compare": "Uporedi",
+      "price": "Cena",
+      "product_price": "Cena",
+      "subtotal": "Međuzbir",
+      "discount": "Popust",
+      "tax": "Porez",
+      "shipping_cost": "Cena dostave",
+      "sku": "Šifra artikla",
+      "true_property": "Da",
+      "false_property": "Ne",
+      "product": "Proizvod",
+      "price_per_item": "Cena po artiklu",
+      "in_stock": "Na stanju",
+      "main_menu": "Glavni meni"
+    },
+    "messages": {
+      "product_out_of_stock": "Nema na stanju",
+      "fill_all_required": "Popunite sva obavezna polja da biste nastavili."
+    },
+    "placeholders": {
+      "select_delivery_method": "Izaberite način dostave",
+      "select_payment_method": "Izaberite način plaćanja"
+    },
+    "links": {
+      "home": "Početna",
+      "catalog": "Katalog",
+      "bulk_order": "Brza porudžbina",
+      "compare": "Uporedi",
+      "contact_us": "Kontaktirajte nas",
+      "dashboard": "Pregled",
+      "account": "Nalog",
+      "profile": "Profil",
+      "change_password": "Promenite lozinku",
+      "addresses": "Adrese",
+      "orders": "Porudžbine",
+      "lists": "Liste",
+      "cart": "Korpa",
+      "skip_to_main_content": "Pređi na glavni sadržaj",
+      "skip_to_footer": "Pređi na podnožje"
+    },
+    "titles": {
+      "order_summary": "Pregled porudžbine",
+      "billing_address": "Adresa za račun",
+      "payment_method": "Način plaćanja",
+      "payment_details": "Podaci za plaćanje",
+      "shipping_address": "Adresa za dostavu",
+      "order_comment": "Napomena uz porudžbinu",
+      "addresses": "Adrese",
+      "buy_now": "Kupi odmah"
+    },
+    "accessibility": {
+      "switch_to_grid_view": "Prikaži kao mrežu",
+      "switch_to_list_view": "Prikaži kao listu"
+    }
+  },
+  "shared": {
+    "layout": {
+      "header": {
+        "top_header": {
+          "link_dashboard": "@:common.links.dashboard",
+          "link_contact_us": "Kontakt",
+          "account_menu_label": "Meni naloga",
+          "no_results": "Nema rezultata"
+        },
+        "bottom_header": {
+          "catalog_menu_button": "Katalog",
+          "main_menu": "Glavni meni"
+        },
+        "preferences_menu": {
+          "aria_label": "Valuta, jezik i tema",
+          "currency": "Valuta",
+          "appearance": "Izgled",
+          "language": "Jezik",
+          "theme": {
+            "light": "Svetla",
+            "dark": "Tamna",
+            "system": "Sistemska"
+          }
+        },
+        "link_sign_in": "Prijavite se",
+        "link_register_now": "Registrujte se",
+        "link_logout": "Odjavite se",
+        "menu": {
+          "home": "@:common.links.home",
+          "catalog": "@:common.links.catalog",
+          "bulk_order": "@:common.links.bulk_order",
+          "cart": "@:common.links.cart",
+          "lists": "@:common.links.lists",
+          "orders": "@:common.links.orders",
+          "contact_us": "@:common.links.contact_us"
+        },
+        "mobile": {
+          "my_account": "@:common.links.account",
+          "account_menu": {
+            "dashboard": "@:common.links.dashboard",
+            "profile": "@:common.links.profile",
+            "change_password": "@:common.links.change_password",
+            "addresses": "@:common.links.addresses",
+            "orders": "@:common.links.orders",
+            "saved_for_later": "Sačuvano za kasnije",
+            "lists": "@:common.links.lists",
+            "security": "@:common.links.security"
+          },
+          "corporate": "@:shared.account.navigation.corporate_title",
+          "corporate_menu": {
+            "company_info": "@:common.links.company_info",
+            "company_members": "@:common.links.company_members"
+          },
+          "settings": "Podešavanja",
+          "currency": "Valuta",
+          "search_bar": {
+            "input_placeholder": "Pretraga"
+          }
+        },
+        "ship_to_selector": {
+          "search": "Pretraga"
+        },
+        "mega_menu": {
+          "aria_labels": {
+            "categories": "Kategorije"
+          }
+        }
+      },
+      "footer": {
+        "contact_us_link": "Kontaktirajte nas",
+        "orders_link": "Porudžbine",
+        "catalog_link": "Katalog"
+      },
+      "search_bar": {
+        "search_button": "Pretraga",
+        "barcode_detector": {
+          "cancel": "@:common.buttons.cancel"
+        },
+        "search_label": "Pretraga"
+      },
+      "search_dropdown": {
+        "categories_label": "Kategorije",
+        "products_label": "Proizvodi"
+      }
+    },
+    "account": {
+      "navigation": {
+        "main_title": "Nalog",
+        "links": {
+          "dashboard": "@:common.links.dashboard",
+          "profile": "@:common.links.profile",
+          "change_password": "@:common.links.change_password",
+          "addresses": "@:common.links.addresses",
+          "orders": "@:common.links.orders",
+          "lists": "@:common.links.lists",
+          "list_details": "@:common.links.list_details",
+          "promotion_coupons": "@:common.links.promotion_coupons",
+          "company_info": "@:common.links.company_info",
+          "company_members": "@:common.links.company_members",
+          "security": "@:common.links.security"
+        }
+      },
+      "sign_in_form": {
+        "login_button": "Prijavite se",
+        "registration_button": "Registrujte se",
+        "errors": {
+          "user_is_locked_out": "@:common.messages.blocked",
+          "password_expired": "@:common.messages.password_expired",
+          "missing_parameter": "@:common.messages.something_went_wrong",
+          "two_factor_required": "@:shared.account.sign_in_form.errors.login_failed"
+        }
+      },
+      "impersonate_form": {
+        "email_label": "E-pošta",
+        "password_label": "Lozinka",
+        "cancel_button": "Otkaži",
+        "errors": {
+          "login_failed": "@:shared.account.sign_in_form.errors.login_failed",
+          "user_is_temporary_locked_out": "@:shared.account.sign_in_form.errors.user_is_temporary_locked_out",
+          "user_is_locked_out": "@:shared.account.sign_in_form.errors.user_is_locked_out",
+          "email_verification_is_required": "@:shared.account.sign_in_form.errors.email_verification_is_required",
+          "user_cannot_login_in_store": "@:shared.account.sign_in_form.errors.user_cannot_login_in_store",
+          "password_expired": "@:shared.account.sign_in_form.errors.password_expired",
+          "user_not_found": "@:shared.account.sign_in_form.errors.user_not_found",
+          "invalid_two_factor_token": "@:shared.account.sign_in_form.errors.invalid_two_factor_token",
+          "code_attempts_exceeded": "@:shared.account.sign_in_form.errors.code_attempts_exceeded",
+          "sign_in_not_allowed": "@:shared.account.sign_in_form.errors.sign_in_not_allowed",
+          "lockout_disabled": "@:shared.account.sign_in_form.errors.lockout_disabled",
+          "mfa_provider_not_available": "@:shared.account.sign_in_form.errors.mfa_provider_not_available",
+          "two_factor_unavailable": "@:shared.account.sign_in_form.errors.two_factor_unavailable",
+          "two_factor_required": "@:shared.account.sign_in_form.errors.two_factor_required",
+          "user_is_locked_in_organization": "@:shared.account.sign_in_form.errors.user_is_locked_in_organization",
+          "duplicate_email_login_attempt": "@:shared.account.sign_in_form.errors.duplicate_email_login_attempt"
+        }
+      },
+      "invite_member_modal": {
+        "cancel_button": "@:common.buttons.cancel",
+        "send_button": "@:common.buttons.send"
+      },
+      "profile_update_success_modal": {
+        "ok_button": "@:common.buttons.ok"
+      },
+      "registration_success_modal": {
+        "ok_button": "@:common.buttons.home"
+      },
+      "reorder_info_modal": {
+        "cancel_button": "@:common.buttons.cancel",
+        "confirm_button": "@:common.buttons.confirm",
+        "product_card": {
+          "quantity_label": "@:common.labels.quantity",
+          "total_label": "@:common.labels.total{':'}",
+          "in_stock_suffix": "@:common.suffixes.product_count_in_stock",
+          "out_of_stock_message": "@:common.messages.product_out_of_stock",
+          "item_can_t_be_purchased_message": "@:common.messages.item_can_t_be_purchased",
+          "item_is_out_of_stock_message": "@:common.messages.item_is_out_of_stock"
+        }
+      },
+      "orders_filter": {
+        "apply_button": "@:common.buttons.apply",
+        "reset_button": "@:common.buttons.reset"
+      }
+    },
+    "sign_in": {
+      "otp_email_sign_in_form": {
+        "request": {
+          "email_label": "@:common.labels.email"
+        }
+      },
+      "mfa_verify_form": {
+        "back_link": "@:shared.sign_in.otp_email_sign_in_form.disabled.back_link"
+      },
+      "sign_in_code_form": {
+        "submit_button": "Prijavite se"
+      }
+    },
+    "cart": {
+      "add_to_cart": {
+        "errors": {
+          "out_of_stock": "Nema na stanju"
+        }
+      },
+      "products_section": {
+        "title": "Proizvodi"
+      },
+      "add_bulk_items_to_cart_results_modal": {
+        "labels": {
+          "sku": "@:common.labels.sku",
+          "quantity": "Količina"
+        }
+      },
+      "clear_cart_modal": {
+        "title": "Isprazni korpu"
+      },
+      "configuration_items": {
+        "columns": {
+          "price": "Cena"
+        }
+      },
+      "coupons_section": {
+        "expires": "@:shared.account.promotion_coupons.expires"
+      }
+    },
+    "catalog": {
+      "product_list": {
+        "product": "Proizvod",
+        "add_to_cart": "Dodaj u korpu"
+      },
+      "view_mode": {
+        "grid_label": "Mreža",
+        "list_label": "Lista"
+      },
+      "product_card": {
+        "price_label": "@:common.labels.product_price"
+      },
+      "product_details": {
+        "variations": {
+          "columns": {
+            "item": "Artikal",
+            "price": "Cena",
+            "quantity": "Količina"
+          },
+          "list": "Lista",
+          "no_results": "Nema rezultata"
+        },
+        "product_variation_card": {
+          "variation_sku_label": "@:common.labels.sku",
+          "price_label": "@:common.labels.product_price",
+          "vendor_label": "@:shared.catalog.product_details.vendor_label"
+        }
+      },
+      "purchased_before_badge": {
+        "title": "@:pages.catalog.purchased_before_filter_card.title"
+      },
+      "branches_modal": {
+        "cancel_button": "Otkaži",
+        "no_results": "Nema rezultata pretrage",
+        "reset_search_button": "Poništi pretragu"
+      }
+    },
+    "checkout": {
+      "accepted_gifts": {
+        "quantity_label": "@:common.labels.quantity"
+      },
+      "shipping_details_section": {
+        "title": "Podaci za dostavu",
+        "labels": {
+          "shipping_address": "Adresa za dostavu",
+          "shipping_method": "Način dostave"
+        }
+      },
+      "billing_details_section": {
+        "title": "Podaci za plaćanje",
+        "payment_card": "Platna kartica",
+        "labels": {
+          "billing_address": "Adresa za račun",
+          "payment_method": "Način plaćanja",
+          "same_as_shipping_address": "Ista kao adresa za dostavu"
+        },
+        "links": {
+          "select_address": "Izaberite adresu za račun"
+        }
+      },
+      "payment_method_modal": {
+        "cancel_button": "@:common.buttons.cancel",
+        "ok_button": "@:common.buttons.ok",
+        "select_button": "@:common.buttons.select"
+      },
+      "select_address_modal": {
+        "cancel_button": "@:common.buttons.cancel",
+        "ok_button": "@:common.buttons.ok",
+        "save_button": "@:common.buttons.save",
+        "select_button": "@:common.buttons.select",
+        "add_address_button": "@:common.buttons.add_new",
+        "phone_label": "@:common.labels.phone{':'}",
+        "email_label": "@:common.labels.email{':'}"
+      },
+      "shipping_method_modal": {
+        "cancel_button": "@:common.buttons.cancel",
+        "ok_button": "@:common.buttons.ok",
+        "select_button": "@:common.buttons.select",
+        "price_label": "@:common.labels.price{':'}"
+      },
+      "select_bopis_modal": {
+        "location_label": "Adresa",
+        "view_list": "Lista"
+      }
+    },
+    "bulk_order": {
+      "manually": {
+        "product_sku_label": "@:common.labels.sku",
+        "quantity_label": "@:common.labels.quantity",
+        "reset_button": "@:common.buttons.reset",
+        "add_to_cart_button": "@:common.buttons.add_to_cart",
+        "cart_link": "Korpa"
+      },
+      "copy_n_paste": {
+        "reset_button": "@:common.buttons.reset",
+        "add_to_cart_button": "@:common.buttons.add_to_cart"
+      },
+      "add_to_cart_sku_errors_modal": {
+        "content": {
+          "sku": "Šifra artikla",
+          "products": "Proizvodi",
+          "quantity": "Količina"
+        }
+      }
+    },
+    "payment": {
+      "bank_card_form": {
+        "pay_now_button": "Plati odmah"
+      },
+      "redirection": {
+        "errors": {
+          "incorrect_payment_method": "@:shared.payment.authorize_net.errors.incorrect_payment_method"
+        }
+      }
+    },
+    "wishlists": {
+      "list_details": {
+        "list_settings_button": "@:shared.wishlists.list_card.rename_list_button"
+      },
+      "add_to_wishlists_modal": {
+        "cancel_button": "@:common.buttons.cancel",
+        "save_button": "Sačuvaj"
+      },
+      "unsuccessful_create_wishlist_modal": {
+        "ok_button": "@:common.buttons.ok"
+      },
+      "add_or_update_wishlist_modal": {
+        "edit_mode_title": "@:shared.wishlists.list_card.rename_list_button",
+        "save_button": "@:common.buttons.save",
+        "cancel_button": "@:common.buttons.cancel"
+      },
+      "stop_sharing_modal": {
+        "cancel_button": "@:common.buttons.cancel"
+      },
+      "delete_wishlist_modal": {
+        "delete_button": "@:common.buttons.delete",
+        "cancel_button": "@:common.buttons.cancel"
+      },
+      "delete_wishlist_product_modal": {
+        "delete_button": "@:common.buttons.delete",
+        "cancel_button": "@:common.buttons.cancel"
+      }
+    },
+    "sorting": {
+      "aria_label": "Sortiranje",
+      "featured": "Izdvojeno",
+      "price_low_to_high": "Cena, od najniže",
+      "price_high_to_low": "Cena, od najviše",
+      "short": {
+        "featured": "Izdvojeno",
+        "price_low_to_high": "Cena ↑",
+        "price_high_to_low": "Cena ↓",
+        "date_new_to_old": "Najnovije",
+        "date_old_to_new": "Najstarije"
+      }
+    },
+    "dashboard": {
+      "cancel": "Otkaži",
+      "reset": "Poništi"
+    },
+    "reporting": {
+      "table": {
+        "orders": "Porudžbine"
+      }
+    }
+  },
+  "pages": {
+    "400": {
+      "home_button": "@:common.buttons.home"
+    },
+    "403": {
+      "home_button": "@:common.buttons.home"
+    },
+    "404": {
+      "home_button": "@:common.buttons.home"
+    },
+    "500": {
+      "home_button": "@:common.buttons.home"
+    },
+    "home": {
+      "meta": {
+        "title": "Početna"
+      },
+      "sign_in_form_title": "Prijavite se"
+    },
+    "forgot_password": {
+      "home_button": "@:common.buttons.home"
+    },
+    "reset_password": {
+      "meta": {
+        "title": "Ponovo postavite lozinku"
+      },
+      "log_in_button": "Prijavite se"
+    },
+    "change_password": {
+      "meta": {
+        "title": "Promenite lozinku"
+      }
+    },
+    "sign_in": {
+      "meta": {
+        "title": "@:pages.sign_in.header"
+      },
+      "header": "Prijavite se"
+    },
+    "sign_up": {
+      "meta": {
+        "title": "@:pages.sign_up.header"
+      },
+      "register_button": "Registrujte se"
+    },
+    "confirm_email": {
+      "meta": {
+        "title": "@:pages.confirm_email.header"
+      },
+      "continue_button": "@:shared.layout.header.link_sign_in",
+      "continue_shopping_button": "@:common.buttons.continue_shopping"
+    },
+    "confirm_invitation": {
+      "meta": {
+        "title": "@:pages.confirm_invitation.header"
+      }
+    },
+    "account": {
+      "addresses": {
+        "meta": {
+          "title": "@:pages.account.addresses.title"
+        },
+        "title": "Adrese"
+      },
+      "dashboard": {
+        "meta": {
+          "title": "@:pages.account.dashboard.title"
+        },
+        "title": "Pregled"
+      },
+      "change_password": {
+        "meta": {
+          "title": "@:pages.account.change_password.title"
+        },
+        "title": "Promenite lozinku",
+        "success_message": "@:pages.change_password.success_message"
+      },
+      "orders": {
+        "meta": {
+          "title": "@:pages.account.orders.title",
+          "table_description": "@:pages.account.orders.title"
+        },
+        "title": "Porudžbine",
+        "status_label": "@:common.labels.status",
+        "date_label": "@:common.labels.date",
+        "total_label": "@:common.labels.total",
+        "no_results_message": "Nema rezultata pretrage",
+        "buttons": {
+          "reset_search": "Poništi pretragu"
+        }
+      },
+      "order_details": {
+        "meta": {
+          "title": "@:pages.account.order_details.title"
+        },
+        "line_items": {
+          "product": "@:common.labels.product",
+          "properties": "@:common.labels.properties",
+          "price_per_item": "@:common.labels.price_per_item",
+          "quantity": "@:common.labels.quantity",
+          "total": "@:common.labels.total",
+          "subtotal": "@:common.labels.subtotal"
+        },
+        "bopis": {
+          "address": "Adresa",
+          "cart_pickup_points_reset_search": "Poništi pretragu"
+        }
+      },
+      "order_payment": {
+        "meta": {
+          "title": "@:pages.account.order_payment.title"
+        },
+        "processed_title": "@:pages.account.order_details.title",
+        "billing_address_label": "Adresa za račun",
+        "payment_method_label": "Način plaćanja",
+        "phone_label": "@:pages.checkout.shipping_details_section.shipping_address_block.phone_label",
+        "email_label": "@:pages.checkout.shipping_details_section.shipping_address_block.email_label",
+        "edit_button": "Izmeni",
+        "continue_shopping_button": "Nastavi kupovinu",
+        "status_label": "@:common.labels.status{':'}"
+      },
+      "lists": {
+        "meta": {
+          "title": "@:shared.account.navigation.links.lists"
+        },
+        "create_list_button_mobile": "Napravi"
+      },
+      "list_details": {
+        "save_changes": "@:common.titles.save_changes",
+        "save_changes_message": "@:common.messages.save_changes"
+      },
+      "profile": {
+        "meta": {
+          "title": "@:pages.account.profile.title"
+        },
+        "title": "Profil",
+        "change_password_title": "Promenite lozinku"
+      },
+      "security": {
+        "title": "@:common.links.security"
+      }
+    },
+    "company": {
+      "info": {
+        "meta": {
+          "title": "@:pages.company.info.title"
+        },
+        "content_header": "Adrese",
+        "labels": {
+          "address": "Adresa",
+          "country": "Država"
+        },
+        "buttons": {
+          "add_new_address": "@:common.buttons.add_new_address"
+        }
+      },
+      "members": {
+        "meta": {
+          "title": "@:pages.company.members.title",
+          "table_description": "@:pages.company.members.title"
+        },
+        "no_results_message": "Nema rezultata pretrage",
+        "buttons": {
+          "reset_search": "Poništi pretragu",
+          "delete": "Obriši"
+        },
+        "content_header": {
+          "email": "E-pošta"
+        }
+      }
+    },
+    "cart": {
+      "meta": {
+        "title": "@:pages.cart.title"
+      },
+      "title": "Korpa za kupovinu",
+      "empty_cart_description": "Vaša korpa je prazna",
+      "empty_cart_search_text": "Potražite proizvode koji su vam potrebni",
+      "recently_browsed_products": "Nedavno pregledano",
+      "save_for_later": "Sačuvaj za kasnije",
+      "saved_for_later": "Sačuvano za kasnije",
+      "move_to_cart": "Premesti u korpu"
+    },
+    "checkout": {
+      "meta": {
+        "title": "@:pages.checkout.title"
+      },
+      "title": "Završetak kupovine"
+    },
+    "catalog": {
+      "meta": {
+        "title": "@:pages.catalog.title",
+        "keywords": "Pawside, katalog, proizvodi",
+        "description": "Pregled proizvoda iz kataloga Pawside."
+      },
+      "title": "Katalog",
+      "instock_filter_card": {
+        "title": "Na stanju",
+        "checkbox_label": "Prikaži samo artikle na stanju",
+        "tooltip_text": "Prikaži samo proizvode koji su na stanju"
+      },
+      "branch_availability_filter_card": {
+        "title": "Dostupnost po poslovnicama",
+        "available_in": "Dostupno u {0}",
+        "branches": "poslovnicama | {n} poslovnica | {n} poslovnica",
+        "select_branch_text": "Izaberite poslovnicu da biste videli proizvode na stanju"
+      },
+      "products_found_message": "rezultata",
+      "products_found_label": "pronađenih proizvoda",
+      "products_found_message_search": "pronađenih rezultata",
+      "filters_button": "@:common.buttons.filters",
+      "sort_by_label": "@:common.labels.sort_by",
+      "choose_button": "@:common.buttons.choose",
+      "no_products_message": "U ovoj kategoriji još nema proizvoda",
+      "no_products_filtered_message": "Nema rezultata pretrage",
+      "no_products_filtered_hint": "Promenite ili poništite filtere.",
+      "no_facet_found_message": "Nema rezultata",
+      "no_products_button": "Poništi pretragu",
+      "show_all_results": "Prikaži sve rezultate"
+    },
+    "product": {
+      "sku_label": "@:common.labels.sku",
+      "sku_copied_message": "@:common.labels.sku successfully copied",
+      "view_cart_button": "Otvori korpu",
+      "price_label": "@:common.labels.product_price{':'}"
+    },
+    "search": {
+      "title": "Pretraga",
+      "sort_by_label": "@:common.labels.sort_by",
+      "choose_button": "@:common.buttons.choose",
+      "home_button": "@:common.buttons.home"
+    },
+    "bulk_order": {
+      "meta": {
+        "title": "Brza porudžbina"
+      }
+    },
+    "demo_landing": {
+      "products_block": {
+        "choose_button": "Izaberi"
+      },
+      "subscription_block": {
+        "submit_button": "@:common.buttons.submit"
+      }
+    },
+    "branch": {
+      "address": "Adresa"
+    },
+    "blocked": {
+      "message": "@:common.messages.blocked"
+    },
+    "brands": {
+      "search": "Pretraga",
+      "no_results": "Nema rezultata"
+    },
+    "brand": {
+      "products_title": "Proizvodi"
+    },
+    "demo_home": {
+      "categories": {
+        "all_categories": "Sve kategorije"
+      },
+      "popular": {
+        "see_all": "Prikaži sve"
+      }
+    }
+  }
+}

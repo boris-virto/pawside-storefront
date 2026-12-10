@@ -137,6 +137,17 @@ afterEach(() => {
   expect(isScopePending.value).toBe(false);
 });
 
+describe("store homepage", () => {
+  it("shows published slug content before the built-in catalog fallback", async () => {
+    await mountMatcher();
+    previewerEmitters.internal({ state: "ready" });
+    await setSlugContentState("ready");
+    expect(wrapper!.getComponent({ name: "slugContent" }).props("isVisible")).toBe(true);
+    await setSlugContentState("empty");
+    expect(wrapper!.getComponent({ name: "internal" }).props("isVisible")).toBe(true);
+  });
+});
+
 describe("Matcher search scope hand-over", () => {
   it("keeps a category scope pending while the loader replaces the category page", async () => {
     await mountMatcher();
