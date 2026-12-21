@@ -69,6 +69,7 @@ type ExtensionEntryType<
  * ExtensionEntryType<Props, Contributed, Condition> defines the entry for a given category.
  */
 export type ExtensionCategoryMapType = {
+  appOverlay: ExtensionEntryType;
   headerMenu: ExtensionEntryType<{ item: ExtendedMenuLinkType }, MenuCountContributionType>;
   mobileMenu: ExtensionEntryType<{ item: ExtendedMenuLinkType }, MenuCountContributionType>;
   accountMenu: ExtensionEntryType<{ item: ExtendedMenuLinkType }>;

@@ -8,6 +8,8 @@
   <NotificationsHost />
 
   <EnvironmentBadge />
+
+  <ExtensionPointList category="appOverlay" />
 </template>
 
 <script setup lang="ts">

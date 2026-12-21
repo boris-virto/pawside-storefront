@@ -52,6 +52,7 @@ export const EXTENSION_NAMES: typeof CUSTOM_EXTENSION_NAMES = merge(
 );
 
 export const EXTENSION_CATEGORIES = {
+  appOverlay: "appOverlay",
   headerMenu: "headerMenu",
   mobileMenu: "mobileMenu",
   accountMenu: "accountMenu",

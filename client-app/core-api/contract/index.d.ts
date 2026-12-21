@@ -5180,6 +5180,7 @@ type ExtensionEntryType<Props = never, Contributed = never, Condition extends (p
  * ExtensionEntryType<Props, Contributed, Condition> defines the entry for a given category.
  */
 type ExtensionCategoryMapType = {
+    appOverlay: ExtensionEntryType;
     headerMenu: ExtensionEntryType<{
         item: ExtendedMenuLinkType;
     }, MenuCountContributionType>;
@@ -5324,6 +5325,7 @@ declare const CUSTOM_EXTENSION_NAMES: {
 };
 declare const EXTENSION_NAMES: typeof CUSTOM_EXTENSION_NAMES;
 declare const EXTENSION_CATEGORIES: {
+    readonly appOverlay: "appOverlay";
     readonly headerMenu: "headerMenu";
     readonly mobileMenu: "mobileMenu";
     readonly accountMenu: "accountMenu";

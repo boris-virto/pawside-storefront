@@ -2,6 +2,22 @@
 
 A module that implements Google Analytics 4 tracking and Google Tag Manager integration for the application.
 
+## Pawside
+
+The Pawside branch uses a dedicated consent flow. It runs only on the top-level HTTPS shop, for store
+`pawside`, with tracking explicitly enabled and a GA4 measurement ID. Demo, embedded previews and GTM
+are excluded. The generic identity and GTM instructions below apply to other deployments.
+
+The banner provides the analytics notice in Serbian Latin, Russian and English. The choice is kept in
+`pawside.analytics.v1` in same-origin local storage. Closing the notice grants nothing. Only an explicit
+grant starts the Google tag. Advertising consent remains denied. The settings button allows withdrawal
+without abandoning checkout. The GA cookies are host-only and configured for 180 days.
+
+The router sends page views using standardized page labels. Turn off enhanced browser history, site
+search, form, outbound link, video and file tracking in the stream. The event filter retains product codes,
+amounts, quantities and transaction IDs, excludes account IDs and free text, and replaces search terms
+with a constant. Review any new fields in `privacy.ts` before enabling them.
+
 ## Basic Usage
 
 ```typescript

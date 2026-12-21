@@ -2,6 +2,7 @@ import { defineAsyncComponent } from "vue";
 import type { ExtensionRegistryStateType } from "@/shared/common/types/extensionRegistry";
 
 export const initialExtensionRegistry: ExtensionRegistryStateType = {
+  appOverlay: {},
   headerMenu: {
     cart: {
       component: defineAsyncComponent(

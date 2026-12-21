@@ -2,8 +2,9 @@ import { sumBy } from "lodash-es";
 import { useCurrency } from "@/core/composables/useCurrency";
 import { globals } from "@/core/globals";
 import { Logger, toCSV } from "@/core/utilities";
-import { DEBUG_PREFIX } from "./constants";
+import { DEBUG_PREFIX, PAWSIDE_STORE_ID } from "./constants";
 import { deferLogin } from "./pending-login";
+import { safeLoginMethod } from "./privacy";
 import { lineItemToGtagItem, productToGtagItem, sendEvent } from "./utils";
 import type { ConfiguredPriceType } from "./types";
 import type { Product, VariationType } from "@/core/api/graphql/types";
@@ -276,9 +277,13 @@ export const events: TrackerEventsType = {
   },
 
   login(method, params) {
-    // A failed attempt stays on the page and is the signed-out visitor's; a success is sent by the page it lands on.
+    // Only the method and outcome may survive the sign-in redirect on Pawside.
     if (params?.success) {
-      deferLogin(method, params);
+      if (globals.storeId === PAWSIDE_STORE_ID) {
+        deferLogin(safeLoginMethod(method), { success: true });
+      } else {
+        deferLogin(method, params);
+      }
       return;
     }
 

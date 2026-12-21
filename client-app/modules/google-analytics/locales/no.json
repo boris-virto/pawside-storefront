@@ -1,0 +1,18 @@
+{
+  "google_analytics": {
+    "consent": {
+      "title": "Analytics cookies",
+      "close": "Close without changing your choice",
+      "settings": "Cookie settings",
+      "enabled": "Analytics is on.",
+      "disabled": "Analytics is off.",
+      "purpose": "May we use Google Analytics cookies to see how people browse and order products? You can shop either way.",
+      "more": "How we use your data",
+      "data": "Google receives a browser identifier, device details, traffic source, page types, sign-in and search activity, product IDs, cart activity, order ID, amount and currency. We use reports to improve the shop. We don’t use them for advertising.",
+      "retention": "Analytics cookies last up to 180 days. We save your choice in this browser until you change it or clear site data. Use the cookie icon to change your choice or withdraw consent at any time.",
+      "privacy": "Google Privacy Policy",
+      "decline": "Decline",
+      "allow": "Allow"
+    }
+  }
+}

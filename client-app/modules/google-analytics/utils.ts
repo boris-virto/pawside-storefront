@@ -1,6 +1,8 @@
 import { useThemeContext } from "@/core/composables/useThemeContext";
+import { globals } from "@/core/globals";
 import { Logger, toCSV } from "@/core/utilities";
-import { canUseDOM, DEBUG_PREFIX } from "./constants";
+import { canUseDOM, DEBUG_PREFIX, PAWSIDE_STORE_ID } from "./constants";
+import { getEventProperties } from "./privacy";
 import type {
   Breadcrumb,
   LineItemType,
@@ -25,10 +27,11 @@ export type ProductToGtagItemContextType = {
 };
 
 export function sendEvent(eventName: Gtag.EventNames | CustomEventNamesType, eventParams?: EventParamsType): void {
+  const params = globals.storeId === PAWSIDE_STORE_ID ? getEventProperties(eventName, eventParams) : eventParams;
   if (canUseDOM && window.gtag) {
-    window.gtag("event", eventName, eventParams);
+    window.gtag("event", eventName, params);
   } else {
-    Logger.debug(DEBUG_PREFIX, eventName, eventParams);
+    Logger.debug(DEBUG_PREFIX, eventName, params);
   }
 }
 
@@ -146,4 +149,15 @@ function getCategories(breadcrumbs: Breadcrumb[] | null | undefined): Record<str
     });
 
   return categories;
+}
+
+export function initializeDataLayer(): void {
+  // Initialize dataLayer for GTM/GA4
+  window.dataLayer = window.dataLayer || [];
+
+  window.gtag = function gtag() {
+    // is not working with rest
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer.push(arguments);
+  };
 }

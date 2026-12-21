@@ -1,0 +1,18 @@
+{
+  "google_analytics": {
+    "consent": {
+      "title": "Analitički kolačići",
+      "close": "Zatvori bez promene izbora",
+      "settings": "Podešavanja kolačića",
+      "enabled": "Analitika je uključena.",
+      "disabled": "Analitika je isključena.",
+      "purpose": "Da li dozvoljavate da koristimo kolačiće servisa Google Analytics da bismo razumeli kako posetioci biraju i naručuju proizvode? Možete kupovati i ako odbijete.",
+      "more": "Kako koristimo podatke",
+      "data": "Google dobija identifikator pregledača, podatke o uređaju, izvor posete, vrste stranica, podatke o prijavama i pretragama, šifre proizvoda, aktivnosti u korpi, oznaku porudžbine, iznos i valutu. Izveštaje koristimo da unapredimo prodavnicu. Ove podatke ne koristimo za oglašavanje.",
+      "retention": "Analitički kolačići važe do 180 dana. Pregledač pamti vaš izbor dok ga ne promenite ili ne obrišete podatke sajta. U svakom trenutku možete da promenite izbor ili povučete pristanak klikom na ikonicu kolačića.",
+      "privacy": "Google politika privatnosti",
+      "decline": "Odbij",
+      "allow": "Dozvoli"
+    }
+  }
+}

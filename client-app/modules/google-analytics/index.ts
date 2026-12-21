@@ -6,10 +6,11 @@ import { useModuleSettings } from "@/core/composables/useModuleSettings";
 import { IS_DEVELOPMENT } from "@/core/constants";
 import { globals } from "@/core/globals";
 import { useUser } from "@/shared/account";
-import { MODULE_ID, GOOGLE_ANALYTICS_SETTINGS_MAPPING } from "./constants";
+import { MODULE_ID, GOOGLE_ANALYTICS_SETTINGS_MAPPING, PAWSIDE_STORE_ID, PAWSIDE_HOST } from "./constants";
 import { sendPendingLogin } from "./pending-login";
 import { buildUserProperties, userPropertiesKey } from "./user-properties";
 import {
+  initializeDataLayer,
   sendEvent as sendEventFunction,
   productToGtagItem as productToGtagItemFunction,
   lineItemToGtagItem as lineItemToGtagItemFunction,
@@ -31,14 +32,27 @@ export async function init({ extendEvents, extendConfig, extendSet }: InitOption
     return;
   }
 
-  // Initialize dataLayer for GTM/GA4
-  window.dataLayer = window.dataLayer || [];
+  if (
+    globals.storeId === PAWSIDE_STORE_ID ||
+    location.hostname.endsWith(".pawside.online") ||
+    globals.storeId === "pawside-demo"
+  ) {
+    if (
+      globals.storeId === PAWSIDE_STORE_ID &&
+      location.origin === `https://${PAWSIDE_HOST}` &&
+      window.top === window &&
+      isEnabled === true &&
+      typeof trackId === "string" &&
+      /^G-[A-Z0-9]+$/.test(trackId) &&
+      !gtmContainerId
+    ) {
+      const { registerConsent } = await import("./consent");
+      await registerConsent(trackId);
+    }
+    return;
+  }
 
-  window.gtag = function gtag() {
-    // is not working with rest
-    // eslint-disable-next-line prefer-rest-params
-    window.dataLayer.push(arguments);
-  };
+  initializeDataLayer();
 
   const usesDataLayerVariables = Boolean(gtmContainerId);
 
